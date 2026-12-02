@@ -1,3 +1,3 @@
 ### Hi, I'm Brian 👋
 
-AI solutions engineer at **Shinko1**, working on presales automation and agentic workflows.
+AI Presales · Solutions Engineer · Forward Deployed Engineer at **Shinko1**, working on Agentic AI, Physical AI, and Conversational AI.
