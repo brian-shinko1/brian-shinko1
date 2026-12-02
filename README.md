@@ -36,8 +36,7 @@ I'm an AI solutions engineer at **Shinko1**. I design and build AI systems that 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=brian-shinko1&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-<img height="165" src="https://streak-stats.demolab.com?user=brian-shinko1&hide_border=true&theme=tokyonight" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=brian-shinko1&hide_border=true&theme=tokyonight" alt="GitHub streak" />
 
 </div>
 
